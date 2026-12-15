@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>New Year Membership Offer | Studio 35 Spruce Grove</title>
+<meta name="claude:search" content="Landing page for a fitness studio's New Year offer: a 1-Year Unlimited Membership with 500 bonus reward points and a free 12-week sugar reset program. Shows classes, two membership plans, testimonials, FAQ and sign-up buttons. Bright royal blue and salmon look. Similar to a gym or group fitness membership sales page.">
+<!-- HOW TO USE: find-and-replace  #join  with your WellnessLiving 1-Year checkout link,  #three  with the 3-Month link,  #trial  with your free class page. Highlighted text (class "tbc") = still to confirm with Tina. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--alt:#F5F2ED;--alt2:#D4EEFC;--ink:#333;--mute:#5b5b66;--line:#e4e0d8;--blue:#4169E1;--salmon:#FF9777;--link:#3454c4;--tbc:#ffe3d8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#16171d;--alt:#1f2129;--alt2:#1d2744;--ink:#ececf1;--mute:#a7a8b5;--line:#33363f;--link:#8fa6f5;--tbc:#5a3326}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#16171d;--alt:#1f2129;--alt2:#1d2744;--ink:#ececf1;--mute:#a7a8b5;--line:#33363f;--link:#8fa6f5;--tbc:#5a3326}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--blue);z-index:10}
+h1,h2,h3,.btn{font-family:Poppins,Inter,sans-serif}
+h1{font-size:clamp(2.1rem,5.6vw,3.6rem);line-height:1.12;margin:0 0 16px;font-weight:700;background:linear-gradient(90deg,#5C76F8,#5A28FF 55%,#F80091);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(1.6rem,3.6vw,2.3rem);line-height:1.2;margin:0 0 12px;font-weight:600}
+h3{font-size:1.1rem;margin:0 0 6px;font-weight:600}
+p{margin:0 0 12px}
+a{color:var(--link)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.alt{background:var(--alt)}.blue{background:var(--alt2)}
+.lead{color:var(--mute);max-width:60ch}
+.btn{display:inline-block;background:#4169E1;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 28px;font-size:1rem;border:0}
+.btn:hover{background:#3558c9}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--salmon);outline-offset:3px}
+.btn.sm{padding:8px 18px;font-size:.88rem;background:#fff;color:#4169E1}
+.btn.ghost{background:transparent;color:var(--link);border:2px solid var(--blue)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--blue);color:#fff;padding:10px 20px;display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap;font-weight:500;font-size:.95rem}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:56px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px;padding:0;list-style:none}
+.chips li{background:var(--alt);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.92rem;font-weight:500}
+.ph{position:relative;min-height:340px;border-radius:28px;background:linear-gradient(145deg,#5C76F8,#5A28FF 60%,#F80091);display:flex;align-items:flex-end;padding:22px;color:#fff}
+.ph small{opacity:.85}
+.badge{position:absolute;top:-18px;right:16px;background:var(--salmon);color:#333;font:700 .95rem/1.25 Poppins,sans-serif;border-radius:16px;padding:12px 16px;max-width:200px;transform:rotate(3deg)}
+.link-under{display:block;margin-top:14px;font-size:.95rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center;padding:28px 0;border-block:1px solid var(--line)}
+.stats b{display:block;font:700 1.9rem/1.1 Poppins,sans-serif;color:var(--link)}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px}
+.alt .card{background:var(--bg)}
+.gift{border-radius:22px;border:2px solid var(--blue)}
+.gift .big{font:700 2.4rem/1 Poppins,sans-serif;color:var(--link);margin-bottom:8px}
+.cls h3{color:var(--link)}.cls p{color:var(--mute);font-size:.95rem}
+.cls a{font-weight:600;font-size:.92rem}
+.plans{align-items:stretch}
+.plan{border-radius:20px;padding:28px;background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column}
+.plan.best{border:2px solid var(--blue)}
+.tag{align-self:flex-start;background:var(--blue);color:#fff;font:600 .8rem Poppins,sans-serif;border-radius:999px;padding:4px 12px;margin-bottom:10px}
+.price{font:700 2.6rem/1.1 Poppins,sans-serif}.price span{font:500 1rem Inter,sans-serif;color:var(--mute)}
+.plan ul{padding-left:20px;margin:14px 0 20px;flex:1}.plan li{margin-bottom:6px}
+.save{color:var(--link);font-weight:600;font-size:.95rem}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;display:flex;gap:16px;align-items:flex-start;margin-bottom:18px}
+.steps li::before{content:counter(s);flex:none;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font:700 1.1rem/40px Poppins,sans-serif;text-align:center}
+.quote{font-size:1.02rem}.quote cite{display:block;margin-top:10px;font-style:normal;font-weight:600;font-size:.95rem}
+.tina{display:grid;grid-template-columns:.7fr 1.3fr;gap:36px;align-items:center}
+.tina .ph{min-height:300px;background:linear-gradient(145deg,#FF9777,#F80091)}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font:600 1.02rem Poppins,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--link)}
+details[open] summary::after{content:"\2212"}
+details p{margin:10px 0 0;color:var(--mute)}
+.final{background:#4169E1;color:#fff;text-align:center}
+.final .btn{background:#fff;color:#4169E1}
+.final h2{color:#fff}
+footer{padding:28px 0;font-size:.88rem;color:var(--mute);text-align:center}
+.tbc{background:var(--tbc);border-radius:4px;padding:0 4px}
+@media (max-width:820px){.hero,.tina,.g2,.g3,.g4{grid-template-columns:1fr}.ph{min-height:240px}.stats{grid-template-columns:1fr}.badge{right:8px}}
+@media (min-width:821px) and (max-width:1000px){.g4{grid-template-columns:repeat(2,1fr)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="bar"><span>Bonus ends Dec 31 at 11:59 PM MT</span><a class="btn sm" href="#join">Claim my bonus</a></div>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <p style="font-weight:600;color:var(--link);margin-bottom:10px">New Year membership offer</p>
+    <h1>Make this year the one you actually stick with</h1>
+    <p class="lead">Join our 1-Year Unlimited Membership before January 1 and get 500 bonus reward points plus a FREE 12-Week Sugar Shut Down Reset to do at home.</p>
+    <ul class="chips"><li>$134.99/month</li><li>All classes included</li><li class="tbc">No sign-up fee</li></ul>
+    <a class="btn" href="#join">Claim my bonus offer</a>
+    <a class="link-under" href="#trial">Not ready to commit? Try a free class first</a>
+  </div>
+  <div class="ph"><div class="badge">500 points + FREE 12-week Reset</div><small>Add a photo of your members laughing in class here</small></div>
+</div>
+
+<div class="wrap stats"><div><b>2000+</b>Happy clients</div><div><b>17</b>Years of experience</div><div><b>5+</b>Unique workout programs</div></div>
+
+<section>
+<div class="wrap">
+<div class="card quote" style="max-width:760px;margin:0 auto"><p>“First timer! It’s definitely a fun experience, friendly and non judgmental environment, exactly the kind of vibes you’d want! Tina is welcoming and has fun while teaching and keeping you moving! I look forward to finishing the rest of my bungee classes and looking into booking others that work with my schedule.”</p><cite>Kaitlyn Ryan</cite></div>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
+<h2>Fitness that feels like play</h2>
+<div class="grid g4" style="margin-top:24px">
+<div class="card"><h3>Fun, not boring</h3><p>Bounce, swing, stretch, and dance. It doesn’t feel like a chore.</p></div>
+<div class="card"><h3>Zero gym intimidation</h3><p>Come as you are. Our fit fam cheers you on.</p></div>
+<div class="card"><h3>Made for women 30 to 60</h3><p>Classes designed to help you feel stronger, more energized, and more confident.</p></div>
+<div class="card"><h3>Easy on your joints</h3><p>Low-impact options so you can enjoy moving again.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Join before January 1 and get two gifts</h2>
+<div class="grid g2" style="margin-top:24px">
+<div class="card gift"><div class="big">500</div><h3>Bonus reward points</h3><p>A head start on your new year. Use them <span class="tbc">where points can be used</span>. Points appear in your account within <span class="tbc">days</span> of your first payment.</p><a class="btn" href="#join">Claim my bonus</a></div>
+<div class="card gift"><div class="big">FREE</div><h3>12-Week Sugar Shut Down Reset</h3><p>An at-home program with simple weekly steps, swaps, recipes, and a tracker to help you build better habits alongside your classes. Delivered to your inbox as soon as you join.</p><a class="btn" href="#join">Claim my bonus</a></div>
+</div>
+</div>
+</section>
+
+<section class="blue">
+<div class="wrap">
+<h2>One membership. Every class you love.</h2>
+<div class="grid g3 cls" style="margin-top:24px">
+<div class="card"><h3>Rebounding</h3><p>A high-energy, low-impact class using rebound shoes to bounce, tone, and build cardio fitness, with 80% less joint impact than traditional workouts.</p><a href="#join">Claim my bonus</a></div>
+<div class="card"><h3>Bungee Fitness</h3><p>A full-body workout using light weights, resistance bands, and our bungee fly system. The cord lightens your body while you work against its resistance, building strength and endurance while you fly.</p><a href="#join">Claim my bonus</a></div>
+<div class="card"><h3>Body Boost</h3><p>A low-impact, all-ages class blending resistance training and stretching for a healthier body and mind. Offered as circuit or instructor-led, so each week brings something new.</p><a href="#join">Claim my bonus</a></div>
+<div class="card"><h3>Mat Pilates</h3><p>A dynamic fusion class using body weight, rings, and resistance bands to build a strong, balanced body. Master controlled movements that target your core, improve flexibility, and sculpt lean muscle.</p><a href="#join">Claim my bonus</a></div>
+<div class="card"><h3>Zumba</h3><p>Dance-fitness party mixing high and low-intensity moves into one calorie-burning workout. Once the Latin rhythms kick in, you’ll forget you’re even exercising.</p><a href="#join">Claim my bonus</a></div>
+<div class="card"><h3>Barre</h3><p>A high-energy fusion of strength, cardio, Pilates, and yoga set to popular music. A full-body workout with intensity levels for everyone.</p><a href="#join">Claim my bonus</a></div>
+<div class="card"><h3>Trapeze Yoga</h3><p>Anti-gravity, zero-impact yoga using a suspended trapeze. Improves balance, decompresses the spine, and builds strength through your core, legs, back, and shoulders.</p><a href="#join">Claim my bonus</a></div>
+<div class="card" style="grid-column:span 2;display:flex;align-items:center"><p style="margin:0"><b>Plus every other class Studio 35 offers.</b> <span class="tbc">Confirm whether this includes kids’ programs and menopause coaching</span></p></div>
+</div>
+</div>
+</section>
+
+<section id="plans">
+<div class="wrap">
+<h2>Pick the plan that fits your life</h2>
+<div class="grid g2 plans" style="margin-top:24px">
+<div class="plan best"><span class="tag">Best value</span><h3>1-Year Unlimited</h3><div class="price">$134.99<span>/month</span></div><p class="save">Save $25 every month compared to the 3-month plan.</p>
+<ul><li>Billed monthly, 12-month commitment</li><li>All classes Studio 35 offers</li><li>Freeze up to 14 days per year</li><li><b>500 bonus points</b> (join by Dec 31)</li><li><b>FREE 12-Week Sugar Shut Down Reset</b> (join by Dec 31)</li></ul>
+<a class="btn" href="#join">Claim my bonus</a></div>
+<div class="plan"><h3 style="margin-top:36px">3-Month Unlimited</h3><div class="price">$159.99<span>/month</span></div><p style="color:var(--mute)">A shorter commitment if you want to try it first.</p>
+<ul><li>Billed monthly, 3-month commitment</li><li>All classes Studio 35 offers</li><li><span class="tbc">Freeze: confirm</span></li><li><span class="tbc">Bonuses: confirm</span></li></ul>
+<a class="btn ghost" href="#three">Choose 3-month</a></div>
+</div>
+<p style="margin-top:18px;color:var(--mute);font-size:.92rem">After your commitment ends, your membership continues month to month. <span class="tbc">Confirm cancellation notice.</span> Join by December 31 at 11:59 PM MT to get your bonuses.</p>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap" style="max-width:720px">
+<h2>Three easy steps</h2>
+<ol class="steps" style="margin-top:24px">
+<li><div><h3>Join</h3><p>Choose your membership and sign up in about 3 minutes.</p></div></li>
+<li><div><h3>Get your bonuses</h3><p>Your points and your Reset download arrive by email.</p></div></li>
+<li><div><h3>Book your first class</h3><p>Show up as you are. We’ll handle the fun.</p></div></li>
+</ol>
+<a class="btn" href="#join">Claim my bonus offer</a>
+</div>
+</section>
+
+<section>
+<div class="wrap tina">
+<div class="ph"><small>Add Tina’s photo here</small></div>
+<div>
+<h2>Meet Tina Hofer</h2>
+<p>Tina Hofer is the heart behind Studio 35: a certified bungee trainer, perimenopause/menopause coach, and fitness educator with a background in marketing and business management.</p>
+<p>Holding certifications across Mat Pilates, Bootcamp, Kangoo Jumps, Trapeze Yoga, Dance Cirque, and Aerial Silks, Tina brings strategy and heart to every class, believing fitness should be challenging, fun, and genuinely transformative.</p>
+<p>Married 27 years, mom of two, and owner of four dogs, Tina’s mission is simple: help every person who walks through Studio 35’s doors leave feeling stronger, happier, and more confident than when they arrived.</p>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
+<h2>What clients have to say about us</h2>
+<div class="grid g2" style="margin-top:24px">
+<div class="card quote"><p>“This was my first time going and I will definitely be back it is an amazing atmosphere and such a great and fun workout. It felt amazing to work out and doing something that is actually fun to do. The instructor was great and encouraging did not make you feel out of place for being new everyone. This truly is an amazing way to relieve some stress. Can’t wait to come back.”</p><cite>Ashley Olund, client</cite></div>
+<div class="card quote"><p>“I have always wanted to try Bungee Fly it looked like so much fun! Oh boy does it live up to that and more! Myself and a friend decided to go and now we can’t get enough and have signed up for more sessions! Tina is great, she goes through all the moves and explains everything, all the ladies we have met so far are lovely and have a great sense of humour.”</p><cite>Liz Henshaw, client</cite></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="max-width:760px">
+<h2>Questions, answered</h2>
+<details><summary>Do I need to be fit to start?</summary><p>Not at all. Every class has options for different levels, and our instructors guide you through each move.</p></details>
+<details><summary>Which classes are included?</summary><p>All classes Studio 35 offers. <span class="tbc">Confirm scope</span></p></details>
+<details><summary>Can I pause my membership?</summary><p>Yes. You can freeze your membership for up to 14 days per year, perfect for holidays and travel.</p></details>
+<details><summary>How do the bonus points work?</summary><p><span class="tbc">Where they can be used and when they post</span></p></details>
+<details><summary>How do I get the Sugar Shut Down Reset?</summary><p>You’ll get the download link in your welcome email right after you join.</p></details>
+<details><summary>What’s the difference between the 12-month and 3-month memberships?</summary><p>Both include unlimited access to all classes. The 12-month membership is $134.99/month and includes the double bonus when you join by Dec 31. The 3-month membership is $159.99/month with a shorter commitment.</p></details>
+<details><summary>What if I’ve never been to Studio 35?</summary><p>Try a free class first, then come back and join before December 31 to still get your bonuses. <span class="tbc">Confirm</span></p></details>
+<details><summary>Is the Reset a medical or diet program?</summary><p>No. It’s a general wellness guide. Please check with your doctor before changing how you eat, especially if you’re pregnant, have a health condition, or take medication.</p></details>
+</div>
+</section>
+
+<section class="final">
+<div class="wrap">
+<h2>Your best year starts before January 1</h2>
+<p>Join today and get 500 bonus points plus your FREE 12-Week Sugar Shut Down Reset.</p>
+<a class="btn" href="#join">Claim my bonus offer</a>
+<p style="margin-top:16px;opacity:.9">Questions? Call 780-901-2818.</p>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>Offer valid for new members who join the 1-Year Unlimited Membership by December 31 at 11:59 PM MT. <span class="tbc">Terms and eligibility</span>. Prices <span class="tbc">plus GST, if applicable</span>.</p><p>Studio 35 · All Rights Reserved · Privacy Policy · Terms and Conditions</p></div></footer>
+</body>
+</html>
